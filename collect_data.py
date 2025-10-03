@@ -88,7 +88,7 @@ def get_news_data(query,start_date,end_date):
 if __name__=="__main__":
 
     end_date=datetime.now()
-    start_date=end_date - timedelta(days=365)
+    start_date=end_date - timedelta(days=29)
 
      # Convert the dates into the string format the APIs expect (YYYY-MM-DD)
     start_str = start_date.strftime('%Y-%m-%d')
