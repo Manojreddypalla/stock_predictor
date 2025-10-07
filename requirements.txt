@@ -1,3 +1,6 @@
 pandas 
 yfinance 
 newsapi-python
+sentence-transformers
+scikit-learn
+joblib
