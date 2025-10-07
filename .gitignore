@@ -1,8 +1,9 @@
 # Environment variables
 .env
 
-# Python virtual environment
+# Python virtual environments
 venv/
+stock/
 
 # Python cache
 __pycache__/
@@ -10,3 +11,15 @@ __pycache__/
 
 # Datasets
 *.csv
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large binaries (safety)
+*.dll
+*.lib
+*.so
+*.dylib
